@@ -1,0 +1,71 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ludo Game – 2 Player</title>
+
+    <style>
+        /* CSS Part 2 me aayega */
+    </style>
+</head>
+
+<body>
+
+    <div id="game-container">
+
+        <h1 class="title">LUDO GAME – 2 PLAYER</h1>
+
+        <!-- Dice Section -->
+        <div id="dice-area">
+            <div id="dice">🎲</div>
+            <button id="roll-btn">ROLL DICE</button>
+            <p id="turn-indicator">Player 1 Turn</p>
+        </div>
+
+        <!-- Ludo Board -->
+        <div id="board">
+
+            <!-- Green Home -->
+            <div class="home green-home">
+                <div class="token g1" data-player="1"></div>
+                <div class="token g2" data-player="1"></div>
+                <div class="token g3" data-player="1"></div>
+                <div class="token g4" data-player="1"></div>
+            </div>
+
+            <!-- Yellow Home -->
+            <div class="home yellow-home">
+                <div class="token y1" data-player="2"></div>
+                <div class="token y2" data-player="2"></div>
+                <div class="token y3" data-player="2"></div>
+                <div class="token y4" data-player="2"></div>
+            </div>
+
+            <!-- Ludo Main Grid -->
+            <div class="grid">
+
+                <!-- 52 Track Cells -->
+                <div id="cells"></div>
+
+                <!-- Final Safe Paths -->
+                <div id="green-path" class="final-path"></div>
+                <div id="yellow-path" class="final-path"></div>
+
+                <!-- Center Winner Area -->
+                <div id="center-home">
+                    <h2 id="winner-text">WINNER</h2>
+                </div>
+
+            </div>
+        </div>
+
+    </div>
+
+    <script>
+        // FULL JavaScript (Complete Game Engine) Part 3 me hoga.
+    </script>
+
+</body>
+</html>
